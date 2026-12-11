@@ -1,0 +1,19 @@
+# Python and notebook caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# experiment-tracking caches (keep the raw results in results/raw/ instead)
+wandb/
+runs/
+
+# large files: link to them from the README instead of committing them
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# the paper stays out of the public repository until it has been marked (brief, Section 13)
+paper/
