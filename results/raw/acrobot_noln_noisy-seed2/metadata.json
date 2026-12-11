@@ -1,0 +1,24 @@
+{
+  "run_id": "acrobot_noln_noisy-seed2",
+  "name": "acrobot_noln_noisy",
+  "label": "PQN (no LN, \u03c3=0.1)",
+  "seed": 2,
+  "config_file": "configs/acrobot_noln_noisy.yaml",
+  "started": "2026-12-11T21:03:05+00:00",
+  "git_commit": "7fd5fd69dcbf0e9df041f0eb81a6400e063a992e (with uncommitted changes)",
+  "versions": {
+    "python": "3.13.2",
+    "numpy": "2.5.5",
+    "yaml": "6.0.4",
+    "torch": "2.15.0+cpu",
+    "gymnasium": "1.4.0"
+  },
+  "hardware": {
+    "platform": "Windows-10-10.0.19045-SP0",
+    "processor": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+    "cpu_count": 24
+  },
+  "status": "completed",
+  "finished": "2026-12-11T21:05:31+00:00",
+  "wall_clock_seconds": 143.5
+}

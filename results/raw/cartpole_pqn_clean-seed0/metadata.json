@@ -1,0 +1,24 @@
+{
+  "run_id": "cartpole_pqn_clean-seed0",
+  "name": "cartpole_pqn_clean",
+  "label": "PQN CartPole-v1 (baseline)",
+  "seed": 0,
+  "config_file": "configs/reproduce/cartpole_pqn_clean.yaml",
+  "started": "2026-12-11T20:31:59+00:00",
+  "git_commit": "4a1d6c29722cb27090e1d4a3fbca83c08a9bc18a (with uncommitted changes)",
+  "versions": {
+    "python": "3.13.2",
+    "numpy": "2.5.5",
+    "yaml": "6.0.4",
+    "torch": "2.15.0+cpu",
+    "gymnasium": "1.4.0"
+  },
+  "hardware": {
+    "platform": "Windows-10-10.0.19045-SP0",
+    "processor": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+    "cpu_count": 24
+  },
+  "status": "completed",
+  "finished": "2026-12-11T20:33:12+00:00",
+  "wall_clock_seconds": 71.1
+}

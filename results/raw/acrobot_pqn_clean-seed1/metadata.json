@@ -1,0 +1,24 @@
+{
+  "run_id": "acrobot_pqn_clean-seed1",
+  "name": "acrobot_pqn_clean",
+  "label": "PQN (LN, clean)",
+  "seed": 1,
+  "config_file": "configs/acrobot_pqn_clean.yaml",
+  "started": "2026-12-11T21:07:58+00:00",
+  "git_commit": "7fd5fd69dcbf0e9df041f0eb81a6400e063a992e (with uncommitted changes)",
+  "versions": {
+    "python": "3.13.2",
+    "numpy": "2.5.5",
+    "yaml": "6.0.4",
+    "torch": "2.15.0+cpu",
+    "gymnasium": "1.4.0"
+  },
+  "hardware": {
+    "platform": "Windows-10-10.0.19045-SP0",
+    "processor": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+    "cpu_count": 24
+  },
+  "status": "completed",
+  "finished": "2026-12-11T21:10:50+00:00",
+  "wall_clock_seconds": 169.3
+}
